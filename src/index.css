@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand:       #B71C1C;
+  --color-brand-dark:  #7B0000;
+  --color-brand-light: #C62828;
+  --color-gold:        #D4A827;
+  --color-gold-light:  #E8C668;
+  --color-cream:       #FAF7F2;
+  --color-cream-dark:  #F0E8DF;
+  --color-muted:       #6B6B6B;
+  --font-script:  'Great Vibes', cursive;
+  --font-heading: 'Cormorant Garant', Georgia, serif;
+  --font-sans:    'Inter', system-ui, sans-serif;
+}
+
+body {
+  background-color: #FAF7F2;
+  color: #1A1A1A;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Cormorant Garant', Georgia, serif;
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  animation: marquee 28s linear infinite;
+}
