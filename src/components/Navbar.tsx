@@ -87,7 +87,7 @@ export default function Navbar() {
           </a>
           <button
             onClick={() => setOpen(!open)}
-            className="md:hidden"
+            className="md:hidden p-2 -mr-2"
             aria-label="Toggle menu"
           >
             {open ? <X size={22} /> : <Menu size={22} />}

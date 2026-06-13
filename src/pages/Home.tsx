@@ -37,7 +37,7 @@ export default function Home() {
     <>
       {/* ── Hero ── */}
       <section
-        className="relative min-h-screen flex flex-col items-center justify-center text-cream px-6"
+        className="relative min-h-[100dvh] flex flex-col items-center justify-center text-cream px-6 py-16"
         style={{
           background: 'linear-gradient(160deg, #7B0000 0%, #B71C1C 45%, #C62828 75%, #B71C1C 100%)',
         }}
@@ -62,7 +62,7 @@ export default function Home() {
           <h1
             style={{
               fontFamily: "'Great Vibes', cursive",
-              fontSize: 'clamp(4rem, 14vw, 10rem)',
+              fontSize: 'clamp(3rem, 14vw, 10rem)',
               color: '#FAF7F2',
               lineHeight: 1,
               marginBottom: '4px',
@@ -81,7 +81,7 @@ export default function Home() {
 
           <p
             className="font-heading italic font-light text-gold mb-8"
-            style={{ fontSize: 'clamp(1.1rem, 3vw, 2rem)' }}
+            style={{ fontSize: 'clamp(1rem, 3vw, 2rem)' }}
           >
             Luxury Bridal &amp; Formal Wear
           </p>
@@ -167,7 +167,7 @@ export default function Home() {
               <Link
                 key={key}
                 to={`/collections/${key}`}
-                className="group relative overflow-hidden flex flex-col justify-end p-8"
+                className="group relative overflow-hidden flex flex-col justify-end p-5 sm:p-8"
                 style={{
                   aspectRatio: '4/5',
                   background: `linear-gradient(145deg, ${cat.gradient.from} 0%, ${cat.gradient.to} 100%)`,

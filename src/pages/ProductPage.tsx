@@ -25,7 +25,7 @@ export default function ProductPage() {
   const whatsappUrl = getProductWhatsAppUrl(product.name)
 
   return (
-    <div className="max-w-7xl mx-auto px-6 lg:px-8 py-12">
+    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
       {/* Breadcrumb */}
       <nav className="flex items-center gap-2 text-xs text-muted font-sans tracking-widest uppercase mb-10 flex-wrap">
         <Link to="/" className="hover:text-brand transition-colors">Home</Link>
@@ -42,9 +42,9 @@ export default function ProductPage() {
         <span style={{ color: '#1A1A1A' }}>{product.name}</span>
       </nav>
 
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-start">
         {/* Colour-story image placeholder */}
-        <div className="relative sticky top-24" style={{ aspectRatio: '3/4' }}>
+        <div className="relative lg:sticky lg:top-24" style={{ aspectRatio: '3/4' }}>
           <div
             className="absolute inset-0"
             style={{
